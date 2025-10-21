@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahot - Web Page Blocked</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<style>
+    ::global {
+        --primary-color: rgb(78, 78, 78);
+        --secondary-color: rgb(83, 83, 83);
+    }
+
+    body {
+        background-color: #ffffff;
+        color: #1a1a1a;
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        padding: 20px;
+        max-width: 650px;
+        position: relative;
+    }
+
+    h1 {
+        font-size: 34px;
+        color: var(--primary-color);
+        margin: 0;
+    }
+
+    h2 {
+        font-size: 24px;
+        color: var(--primary-color);
+    }
+
+    h3 {
+        font-size: 18px;
+        color: var(--primary-color);
+    }
+
+    h4 {
+        font-size: 16px;
+        color: var(--primary-color);
+    }
+
+    p,
+    table,
+    td {
+        opacity: 0.8;
+        font-size: 16px;
+        color: var(--secondary-color);
+    }
+
+    .logo {
+        height: 150px;
+        object-fit: contain;
+    }
+
+    #url-table {
+        width: 100%;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <img src="kahot-logo.png" alt="KAHOT Logo" class="logo">
+        <h1>Intrusion Prevention - Access Blocked</h1>
+        <h3>Web Page Blocked</h3>
+        <p>You have tried to access a web page that is in violation of Kahot usage policies.</p>
+        <table id="url-table">
+            <tr>
+                <td style="width: 100px;">URL</td>
+                <td id="url-element">https://www.google.com</td>
+            </tr>
+        </table>
+        <p>If you believe this is an error, please contact administrator at
+            <a href="https://kahot.id">kahot.id</a>.
+        </p>
+    </div>
+    <script>
+        let url = new URL(window.location.href);
+        let urlElement = document.getElementById('url-element');
+        urlElement.textContent = url.href;
+    </script>
+</body>
+
+</html>
