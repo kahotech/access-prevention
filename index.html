@@ -26,6 +26,7 @@
     }
 
     .container {
+        margin-top: -3rem;
         padding: 20px;
         max-width: 650px;
         position: relative;
@@ -60,8 +61,21 @@
         color: var(--secondary-color);
     }
 
+    .text-peraturan {
+        opacity: .9;
+        font-weight: 600;
+        font-family: monospace;
+        margin-bottom: 2rem;
+    }
+
+    .logo-container {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+    }
+
     .logo {
-        height: 150px;
+        height: 130px;
         object-fit: contain;
     }
 
@@ -70,22 +84,35 @@
         margin-top: 20px;
         margin-bottom: 20px;
     }
+
+    @media (min-width: 320px) and (max-width: 480px) {
+        .logo {
+            height: 95px;
+        }
+    }
 </style>
 
 <body>
     <div class="container">
-        <img src="kahot-logo.png" alt="KAHOT Logo" class="logo">
-        <h1>Intrusion Prevention - Access Blocked</h1>
-        <h3>Web Page Blocked</h3>
-        <p>You have tried to access a web page that is in violation of Kahot usage policies.</p>
+        <div class="logo-container">
+            <img src="kahot-logo.png" alt="KAHOT Logo" class="logo">
+            <img src="komdigi.png" alt="KAHOT Logo" class="logo">
+        </div>
+        <h1>SITUS DIBLOKIR</h1>
+        <p>Akses ke situs ini dicegah oleh Pemerintah Indonesia, karena mengandung konten negatif dan melanggar
+            peraturan perundang-undangan di Indonesia.</p>
         <table id="url-table">
             <tr>
                 <td style="width: 100px;">URL</td>
                 <td id="url-element">https://www.google.com</td>
             </tr>
         </table>
-        <p>If you believe this is an error, please contact administrator at
-            <a href="https://kahot.id">kahot.id</a>.
+        <p class="text-peraturan">
+            Undang-undang RI Nomor 19 Tahun 2016 Pasal 40 (2A) dan (2B) Tentang informasi dan transaksi elektronik.
+        </p>
+        <p>
+            Jika ini adalah kesalahan, silahkan hubungi kami melalui:
+            <a href="mailto:support@kahot.id">support@kahot.id</a>
         </p>
     </div>
     <script>
